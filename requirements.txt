@@ -1,0 +1,11 @@
+# Versions are those the reported results were produced with.  reproduce.py --check
+# needs none of them; it reads the stored JSON with the standard library alone.
+numpy==2.4.0
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.9
+networkx==3.6.1
+pyarrow==25.0.1
+
+# Only the embedding-reranking arm needs this one, and it pulls in torch.
+sentence-transformers==5.4.1

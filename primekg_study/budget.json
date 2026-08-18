@@ -1,0 +1,264 @@
+{
+ "model": "hypergeometric zero-hit: P(evict) = C(n-g, k) / C(n, k)",
+ "tokens_per_triple_assumed": 20,
+ "targets": [
+  0.1,
+  0.05,
+  0.01
+ ],
+ "validation_hetionet": {
+  "queries": 3248,
+  "split": "strict (unseen phrasing, unseen entities)",
+  "per_k": [
+   {
+    "k": 5,
+    "predicted_eviction": 0.4434,
+    "measured_eviction": 0.4461,
+    "measured_ci95": [
+     0.4292,
+     0.4627
+    ],
+    "inside_ci": true,
+    "measured_precision": 0.3097,
+    "predicted_precision": 0.3158,
+    "kaping_eviction": 0.2118
+   },
+   {
+    "k": 10,
+    "predicted_eviction": 0.3329,
+    "measured_eviction": 0.3402,
+    "measured_ci95": [
+     0.3242,
+     0.3565
+    ],
+    "inside_ci": true,
+    "measured_precision": 0.3111,
+    "predicted_precision": 0.3158,
+    "kaping_eviction": 0.1542
+   },
+   {
+    "k": 20,
+    "predicted_eviction": 0.2315,
+    "measured_eviction": 0.2349,
+    "measured_ci95": [
+     0.2208,
+     0.2497
+    ],
+    "inside_ci": true,
+    "measured_precision": 0.3116,
+    "predicted_precision": 0.3158,
+    "kaping_eviction": 0.1093
+   },
+   {
+    "k": 50,
+    "predicted_eviction": 0.1211,
+    "measured_eviction": 0.1204,
+    "measured_ci95": [
+     0.1096,
+     0.1318
+    ],
+    "inside_ci": true,
+    "measured_precision": 0.312,
+    "predicted_precision": 0.3158,
+    "kaping_eviction": 0.0662
+   }
+  ]
+ },
+ "graphs": {
+  "Hetionet": {
+   "queries": 74825,
+   "reachable_mean": 120.9,
+   "reachable_median": 64,
+   "reachable_max": 15954,
+   "expected_precision": 0.2349,
+   "predicted_eviction": {
+    "5": 0.4454,
+    "10": 0.3003,
+    "20": 0.1745,
+    "50": 0.0616,
+    "100": 0.0206,
+    "200": 0.0048,
+    "500": 0.0003,
+    "1000": 0.0
+   },
+   "required_k": {
+    "0.10": {
+     "triples": 35,
+     "approx_tokens": 700
+    },
+    "0.05": {
+     "triples": 58,
+     "approx_tokens": 1160
+    },
+    "0.01": {
+     "triples": 146,
+     "approx_tokens": 2920
+    }
+   }
+  },
+  "PrimeKG": {
+   "queries": 225058,
+   "reachable_mean": 145.1,
+   "reachable_median": 64.0,
+   "reachable_max": 16855,
+   "expected_precision": 0.285,
+   "predicted_eviction": {
+    "5": 0.4331,
+    "10": 0.3313,
+    "20": 0.2311,
+    "50": 0.1093,
+    "100": 0.0426,
+    "200": 0.0119,
+    "500": 0.0035,
+    "1000": 0.0011
+   },
+   "required_k": {
+    "0.10": {
+     "triples": 55,
+     "approx_tokens": 1100
+    },
+    "0.05": {
+     "triples": 91,
+     "approx_tokens": 1820
+    },
+    "0.01": {
+     "triples": 227,
+     "approx_tokens": 4540
+    }
+   }
+  },
+  "WebQSP": {
+   "queries": 3145,
+   "reachable_mean": 508.6,
+   "reachable_median": 214,
+   "reachable_max": 1975,
+   "expected_precision": 0.0459,
+   "predicted_eviction": {
+    "5": 0.8308,
+    "10": 0.7308,
+    "20": 0.6057,
+    "50": 0.4214,
+    "100": 0.2909,
+    "200": 0.1847,
+    "500": 0.0805,
+    "1000": 0.031
+   },
+   "required_k": {
+    "0.10": {
+     "triples": 406,
+     "approx_tokens": 8120
+    },
+    "0.05": {
+     "triples": 760,
+     "approx_tokens": 15200
+    },
+    "0.01": {
+     "triples": 1396,
+     "approx_tokens": 27920
+    }
+   }
+  }
+ },
+ "hetionet_by_entity_type": {
+  "Anatomy": {
+   "queries": 108,
+   "reachable_mean": 10719,
+   "reachable_median": 10229.5,
+   "reachable_max": 15954,
+   "expected_precision": 0.4494,
+   "predicted_eviction": {
+    "20": 0.0075,
+    "50": 0.0001
+   },
+   "required_k": {
+    "0.10": {
+     "triples": 8,
+     "approx_tokens": 160
+    },
+    "0.05": {
+     "triples": 11,
+     "approx_tokens": 220
+    },
+    "0.01": {
+     "triples": 19,
+     "approx_tokens": 380
+    }
+   }
+  },
+  "Compound": {
+   "queries": 5408,
+   "reachable_mean": 171.5,
+   "reachable_median": 113.0,
+   "reachable_max": 1132,
+   "expected_precision": 0.2571,
+   "predicted_eviction": {
+    "20": 0.3005,
+    "50": 0.1623
+   },
+   "required_k": {
+    "0.10": {
+     "triples": 83,
+     "approx_tokens": 1660
+    },
+    "0.05": {
+     "triples": 139,
+     "approx_tokens": 2780
+    },
+    "0.01": {
+     "triples": 309,
+     "approx_tokens": 6180
+    }
+   }
+  },
+  "Disease": {
+   "queries": 597,
+   "reachable_mean": 311.4,
+   "reachable_median": 178,
+   "reachable_max": 1079,
+   "expected_precision": 0.2234,
+   "predicted_eviction": {
+    "20": 0.1946,
+    "50": 0.0979
+   },
+   "required_k": {
+    "0.10": {
+     "triples": 49,
+     "approx_tokens": 980
+    },
+    "0.05": {
+     "triples": 108,
+     "approx_tokens": 2160
+    },
+    "0.01": {
+     "triples": 361,
+     "approx_tokens": 7220
+    }
+   }
+  },
+  "Gene": {
+   "queries": 68712,
+   "reachable_mean": 98.6,
+   "reachable_median": 61.0,
+   "reachable_max": 6582,
+   "expected_precision": 0.2329,
+   "predicted_eviction": {
+    "20": 0.1647,
+    "50": 0.0535
+   },
+   "required_k": {
+    "0.10": {
+     "triples": 32,
+     "approx_tokens": 640
+    },
+    "0.05": {
+     "triples": 53,
+     "approx_tokens": 1060
+    },
+    "0.01": {
+     "triples": 125,
+     "approx_tokens": 2500
+    }
+   }
+  }
+ }
+}

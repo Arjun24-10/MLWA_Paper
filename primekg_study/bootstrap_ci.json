@@ -1,0 +1,1107 @@
+{
+ "n_bootstrap": 10000,
+ "seed": 20260812,
+ "method": "percentile bootstrap; primary interval resamples entities (clusters), comparison interval resamples slots; medians and threshold fractions are slot level only",
+ "slices": {
+  "hetionet_stored": {
+   "slice": "hetionet_stored",
+   "n_slots": 74825,
+   "n_entities": 17561,
+   "slots_per_entity": 4.261,
+   "mean": 0.2349,
+   "ci95_entity_clustered": [
+    0.2337,
+    0.2361
+   ],
+   "ci95_slot_level": [
+    0.2332,
+    0.2366
+   ],
+   "design_effect_width_ratio": 0.71,
+   "median": 0.1346,
+   "ci95_median_slot_level": [
+    0.1333,
+    0.1364
+   ],
+   "p10": 0.02,
+   "p90": 0.6364,
+   "frac_below_0_5": 0.829,
+   "frac_below_0_5_ci95_slot_level": [
+    0.8264,
+    0.8318
+   ],
+   "frac_below_0_1": 0.4167,
+   "frac_below_0_1_ci95_slot_level": [
+    0.4132,
+    0.4202
+   ],
+   "by_entity_type": {
+    "Anatomy": {
+     "slice": "Anatomy",
+     "n_slots": 108,
+     "n_entities": 36,
+     "slots_per_entity": 3.0,
+     "mean": 0.4494,
+     "ci95_entity_clustered": [
+      0.4389,
+      0.4609
+     ],
+     "ci95_slot_level": [
+      0.3975,
+      0.5025
+     ],
+     "design_effect_width_ratio": 0.21,
+     "median": 0.3067,
+     "ci95_median_slot_level": [
+      0.2768,
+      0.3728
+     ],
+     "p10": 0.175,
+     "p90": 0.8889,
+     "frac_below_0_5": 0.6667,
+     "frac_below_0_5_ci95_slot_level": [
+      0.5741,
+      0.75
+     ],
+     "frac_below_0_1": 0.0093,
+     "frac_below_0_1_ci95_slot_level": [
+      0.0,
+      0.0278
+     ]
+    },
+    "Compound": {
+     "slice": "Compound",
+     "n_slots": 5408,
+     "n_entities": 1390,
+     "slots_per_entity": 3.891,
+     "mean": 0.2571,
+     "ci95_entity_clustered": [
+      0.2522,
+      0.262
+     ],
+     "ci95_slot_level": [
+      0.2485,
+      0.2656
+     ],
+     "design_effect_width_ratio": 0.57,
+     "median": 0.087,
+     "ci95_median_slot_level": [
+      0.0792,
+      0.0934
+     ],
+     "p10": 0.0074,
+     "p90": 0.8571,
+     "frac_below_0_5": 0.7751,
+     "frac_below_0_5_ci95_slot_level": [
+      0.7642,
+      0.7862
+     ],
+     "frac_below_0_1": 0.522,
+     "frac_below_0_1_ci95_slot_level": [
+      0.5089,
+      0.5351
+     ]
+    },
+    "Disease": {
+     "slice": "Disease",
+     "n_slots": 597,
+     "n_entities": 133,
+     "slots_per_entity": 4.489,
+     "mean": 0.2234,
+     "ci95_entity_clustered": [
+      0.2152,
+      0.2319
+     ],
+     "ci95_slot_level": [
+      0.2076,
+      0.2395
+     ],
+     "design_effect_width_ratio": 0.52,
+     "median": 0.1809,
+     "ci95_median_slot_level": [
+      0.1553,
+      0.2083
+     ],
+     "p10": 0.0151,
+     "p90": 0.4708,
+     "frac_below_0_5": 0.9162,
+     "frac_below_0_5_ci95_slot_level": [
+      0.8928,
+      0.938
+     ],
+     "frac_below_0_1": 0.3685,
+     "frac_below_0_1_ci95_slot_level": [
+      0.33,
+      0.407
+     ]
+    },
+    "Gene": {
+     "slice": "Gene",
+     "n_slots": 68712,
+     "n_entities": 16002,
+     "slots_per_entity": 4.294,
+     "mean": 0.2329,
+     "ci95_entity_clustered": [
+      0.2317,
+      0.2341
+     ],
+     "ci95_slot_level": [
+      0.2312,
+      0.2347
+     ],
+     "design_effect_width_ratio": 0.69,
+     "median": 0.1372,
+     "ci95_median_slot_level": [
+      0.1351,
+      0.1389
+     ],
+     "p10": 0.0219,
+     "p90": 0.6207,
+     "frac_below_0_5": 0.8328,
+     "frac_below_0_5_ci95_slot_level": [
+      0.83,
+      0.8355
+     ],
+     "frac_below_0_1": 0.4095,
+     "frac_below_0_1_ci95_slot_level": [
+      0.4059,
+      0.4132
+     ]
+    }
+   }
+  },
+  "hetionet_incident": {
+   "slice": "hetionet_incident",
+   "n_slots": 183343,
+   "n_entities": 20729,
+   "slots_per_entity": 8.845,
+   "mean": 0.1218,
+   "ci95_entity_clustered": [
+    0.1211,
+    0.1225
+   ],
+   "ci95_slot_level": [
+    0.121,
+    0.1226
+   ],
+   "design_effect_width_ratio": 0.87,
+   "median": 0.0541,
+   "ci95_median_slot_level": [
+    0.0534,
+    0.0545
+   ],
+   "p10": 0.0086,
+   "p90": 0.3415,
+   "frac_below_0_5": 0.9482,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9472,
+    0.9492
+   ],
+   "frac_below_0_1": 0.6607,
+   "frac_below_0_1_ci95_slot_level": [
+    0.6584,
+    0.6629
+   ],
+   "by_entity_type": {
+    "Anatomy": {
+     "slice": "Anatomy",
+     "n_slots": 550,
+     "n_entities": 239,
+     "slots_per_entity": 2.301,
+     "mean": 0.4573,
+     "ci95_entity_clustered": [
+      0.4459,
+      0.4691
+     ],
+     "ci95_slot_level": [
+      0.4292,
+      0.4861
+     ],
+     "design_effect_width_ratio": 0.41,
+     "median": 0.3919,
+     "ci95_median_slot_level": [
+      0.3333,
+      0.4473
+     ],
+     "p10": 0.0032,
+     "p90": 0.9445,
+     "frac_below_0_5": 0.5564,
+     "frac_below_0_5_ci95_slot_level": [
+      0.5145,
+      0.5982
+     ],
+     "frac_below_0_1": 0.1927,
+     "frac_below_0_1_ci95_slot_level": [
+      0.16,
+      0.2255
+     ]
+    },
+    "Compound": {
+     "slice": "Compound",
+     "n_slots": 7266,
+     "n_entities": 1479,
+     "slots_per_entity": 4.913,
+     "mean": 0.2036,
+     "ci95_entity_clustered": [
+      0.1999,
+      0.2075
+     ],
+     "ci95_slot_level": [
+      0.1971,
+      0.2101
+     ],
+     "design_effect_width_ratio": 0.58,
+     "median": 0.0556,
+     "ci95_median_slot_level": [
+      0.0526,
+      0.0604
+     ],
+     "p10": 0.006,
+     "p90": 0.7386,
+     "frac_below_0_5": 0.8306,
+     "frac_below_0_5_ci95_slot_level": [
+      0.8219,
+      0.8393
+     ],
+     "frac_below_0_1": 0.5917,
+     "frac_below_0_1_ci95_slot_level": [
+      0.5804,
+      0.6031
+     ]
+    },
+    "Disease": {
+     "slice": "Disease",
+     "n_slots": 831,
+     "n_entities": 134,
+     "slots_per_entity": 6.201,
+     "mean": 0.1617,
+     "ci95_entity_clustered": [
+      0.1549,
+      0.169
+     ],
+     "ci95_slot_level": [
+      0.1497,
+      0.1738
+     ],
+     "design_effect_width_ratio": 0.59,
+     "median": 0.0889,
+     "ci95_median_slot_level": [
+      0.0732,
+      0.1109
+     ],
+     "p10": 0.0065,
+     "p90": 0.3988,
+     "frac_below_0_5": 0.9483,
+     "frac_below_0_5_ci95_slot_level": [
+      0.9326,
+      0.9627
+     ],
+     "frac_below_0_1": 0.5114,
+     "frac_below_0_1_ci95_slot_level": [
+      0.4777,
+      0.5451
+     ]
+    },
+    "Gene": {
+     "slice": "Gene",
+     "n_slots": 174696,
+     "n_entities": 18877,
+     "slots_per_entity": 9.254,
+     "mean": 0.1172,
+     "ci95_entity_clustered": [
+      0.1165,
+      0.1178
+     ],
+     "ci95_slot_level": [
+      0.1164,
+      0.1179
+     ],
+     "design_effect_width_ratio": 0.87,
+     "median": 0.0536,
+     "ci95_median_slot_level": [
+      0.0531,
+      0.0541
+     ],
+     "p10": 0.0088,
+     "p90": 0.3299,
+     "frac_below_0_5": 0.9543,
+     "frac_below_0_5_ci95_slot_level": [
+      0.9533,
+      0.9553
+     ],
+     "frac_below_0_1": 0.6657,
+     "frac_below_0_1_ci95_slot_level": [
+      0.6635,
+      0.6679
+     ]
+    }
+   }
+  },
+  "primekg_stored": {
+   "slice": "primekg_stored",
+   "n_slots": 225058,
+   "n_entities": 64131,
+   "slots_per_entity": 3.509,
+   "mean": 0.285,
+   "ci95_entity_clustered": [
+    0.2837,
+    0.2863
+   ],
+   "ci95_slot_level": [
+    0.2838,
+    0.2862
+   ],
+   "design_effect_width_ratio": 1.08,
+   "median": 0.1429,
+   "ci95_median_slot_level": [
+    0.1389,
+    0.1429
+   ],
+   "p10": 0.0122,
+   "p90": 0.8,
+   "frac_below_0_5": 0.7133,
+   "frac_below_0_5_ci95_slot_level": [
+    0.7115,
+    0.7152
+   ],
+   "frac_below_0_1": 0.4463,
+   "frac_below_0_1_ci95_slot_level": [
+    0.4442,
+    0.4483
+   ],
+   "by_entity_type": {
+    "anatomy": {
+     "slice": "anatomy",
+     "n_slots": 389,
+     "n_entities": 160,
+     "slots_per_entity": 2.431,
+     "mean": 0.4113,
+     "ci95_entity_clustered": [
+      0.399,
+      0.4244
+     ],
+     "ci95_slot_level": [
+      0.3657,
+      0.4582
+     ],
+     "design_effect_width_ratio": 0.27,
+     "median": 0.0416,
+     "ci95_median_slot_level": [
+      0.0065,
+      0.1582
+     ],
+     "p10": 0.0001,
+     "p90": 0.9998,
+     "frac_below_0_5": 0.5861,
+     "frac_below_0_5_ci95_slot_level": [
+      0.5373,
+      0.635
+     ],
+     "frac_below_0_1": 0.5244,
+     "frac_below_0_1_ci95_slot_level": [
+      0.4756,
+      0.5733
+     ]
+    },
+    "biological_process": {
+     "slice": "biological_process",
+     "n_slots": 25385,
+     "n_entities": 12524,
+     "slots_per_entity": 2.027,
+     "mean": 0.4934,
+     "ci95_entity_clustered": [
+      0.4927,
+      0.494
+     ],
+     "ci95_slot_level": [
+      0.4902,
+      0.4965
+     ],
+     "design_effect_width_ratio": 0.21,
+     "median": 0.5,
+     "ci95_median_slot_level": [
+      0.5,
+      0.5
+     ],
+     "p10": 0.1429,
+     "p90": 0.8333,
+     "frac_below_0_5": 0.4404,
+     "frac_below_0_5_ci95_slot_level": [
+      0.4344,
+      0.4464
+     ],
+     "frac_below_0_1": 0.0579,
+     "frac_below_0_1_ci95_slot_level": [
+      0.055,
+      0.0607
+     ]
+    },
+    "cellular_component": {
+     "slice": "cellular_component",
+     "n_slots": 3518,
+     "n_entities": 1758,
+     "slots_per_entity": 2.001,
+     "mean": 0.4997,
+     "ci95_entity_clustered": [
+      0.4993,
+      0.5
+     ],
+     "ci95_slot_level": [
+      0.4895,
+      0.5096
+     ],
+     "design_effect_width_ratio": 0.03,
+     "median": 0.5,
+     "ci95_median_slot_level": [
+      0.5,
+      0.5
+     ],
+     "p10": 0.0769,
+     "p90": 0.9231,
+     "frac_below_0_5": 0.4306,
+     "frac_below_0_5_ci95_slot_level": [
+      0.4144,
+      0.4471
+     ],
+     "frac_below_0_1": 0.1251,
+     "frac_below_0_1_ci95_slot_level": [
+      0.114,
+      0.1359
+     ]
+    },
+    "disease": {
+     "slice": "disease",
+     "n_slots": 25623,
+     "n_entities": 9068,
+     "slots_per_entity": 2.826,
+     "mean": 0.3542,
+     "ci95_entity_clustered": [
+      0.3517,
+      0.3566
+     ],
+     "ci95_slot_level": [
+      0.3502,
+      0.3581
+     ],
+     "design_effect_width_ratio": 0.62,
+     "median": 0.2143,
+     "ci95_median_slot_level": [
+      0.2069,
+      0.2222
+     ],
+     "p10": 0.0312,
+     "p90": 0.8696,
+     "frac_below_0_5": 0.655,
+     "frac_below_0_5_ci95_slot_level": [
+      0.6491,
+      0.6608
+     ],
+     "frac_below_0_1": 0.3173,
+     "frac_below_0_1_ci95_slot_level": [
+      0.3116,
+      0.323
+     ]
+    },
+    "drug": {
+     "slice": "drug",
+     "n_slots": 10436,
+     "n_entities": 3149,
+     "slots_per_entity": 3.314,
+     "mean": 0.3019,
+     "ci95_entity_clustered": [
+      0.2975,
+      0.3064
+     ],
+     "ci95_slot_level": [
+      0.2941,
+      0.3098
+     ],
+     "design_effect_width_ratio": 0.57,
+     "median": 0.0282,
+     "ci95_median_slot_level": [
+      0.0258,
+      0.0304
+     ],
+     "p10": 0.002,
+     "p90": 0.9858,
+     "frac_below_0_5": 0.6986,
+     "frac_below_0_5_ci95_slot_level": [
+      0.6897,
+      0.7074
+     ],
+     "frac_below_0_1": 0.6274,
+     "frac_below_0_1_ci95_slot_level": [
+      0.6181,
+      0.6366
+     ]
+    },
+    "effect/phenotype": {
+     "slice": "effect/phenotype",
+     "n_slots": 19968,
+     "n_entities": 9065,
+     "slots_per_entity": 2.203,
+     "mean": 0.4542,
+     "ci95_entity_clustered": [
+      0.4521,
+      0.4564
+     ],
+     "ci95_slot_level": [
+      0.4503,
+      0.4581
+     ],
+     "design_effect_width_ratio": 0.55,
+     "median": 0.5,
+     "ci95_median_slot_level": [
+      0.5,
+      0.5
+     ],
+     "p10": 0.0667,
+     "p90": 0.8571,
+     "frac_below_0_5": 0.4577,
+     "frac_below_0_5_ci95_slot_level": [
+      0.4509,
+      0.4647
+     ],
+     "frac_below_0_1": 0.1348,
+     "frac_below_0_1_ci95_slot_level": [
+      0.1301,
+      0.1394
+     ]
+    },
+    "exposure": {
+     "slice": "exposure",
+     "n_slots": 1239,
+     "n_entities": 430,
+     "slots_per_entity": 2.881,
+     "mean": 0.3471,
+     "ci95_entity_clustered": [
+      0.3365,
+      0.358
+     ],
+     "ci95_slot_level": [
+      0.3349,
+      0.3596
+     ],
+     "design_effect_width_ratio": 0.87,
+     "median": 0.3077,
+     "ci95_median_slot_level": [
+      0.28,
+      0.3333
+     ],
+     "p10": 0.0808,
+     "p90": 0.6667,
+     "frac_below_0_5": 0.6893,
+     "frac_below_0_5_ci95_slot_level": [
+      0.6634,
+      0.7143
+     ],
+     "frac_below_0_1": 0.134,
+     "frac_below_0_1_ci95_slot_level": [
+      0.1154,
+      0.1533
+     ]
+    },
+    "gene/protein": {
+     "slice": "gene/protein",
+     "n_slots": 125700,
+     "n_entities": 21584,
+     "slots_per_entity": 5.824,
+     "mean": 0.1717,
+     "ci95_entity_clustered": [
+      0.1709,
+      0.1725
+     ],
+     "ci95_slot_level": [
+      0.1704,
+      0.173
+     ],
+     "design_effect_width_ratio": 0.62,
+     "median": 0.0519,
+     "ci95_median_slot_level": [
+      0.0513,
+      0.0526
+     ],
+     "p10": 0.0096,
+     "p90": 0.6071,
+     "frac_below_0_5": 0.864,
+     "frac_below_0_5_ci95_slot_level": [
+      0.8621,
+      0.8659
+     ],
+     "frac_below_0_1": 0.6311,
+     "frac_below_0_1_ci95_slot_level": [
+      0.6284,
+      0.6337
+     ]
+    },
+    "molecular_function": {
+     "slice": "molecular_function",
+     "n_slots": 8760,
+     "n_entities": 4373,
+     "slots_per_entity": 2.003,
+     "mean": 0.4992,
+     "ci95_entity_clustered": [
+      0.4987,
+      0.4996
+     ],
+     "ci95_slot_level": [
+      0.494,
+      0.5042
+     ],
+     "design_effect_width_ratio": 0.09,
+     "median": 0.5,
+     "ci95_median_slot_level": [
+      0.5,
+      0.5
+     ],
+     "p10": 0.1667,
+     "p90": 0.8333,
+     "frac_below_0_5": 0.3643,
+     "frac_below_0_5_ci95_slot_level": [
+      0.3545,
+      0.3743
+     ],
+     "frac_below_0_1": 0.057,
+     "frac_below_0_1_ci95_slot_level": [
+      0.0522,
+      0.062
+     ]
+    },
+    "pathway": {
+     "slice": "pathway",
+     "n_slots": 4040,
+     "n_entities": 2020,
+     "slots_per_entity": 2.0,
+     "mean": 0.5,
+     "ci95_entity_clustered": [
+      0.5,
+      0.5
+     ],
+     "ci95_slot_level": [
+      0.4888,
+      0.5114
+     ],
+     "design_effect_width_ratio": 0.0,
+     "median": 0.5,
+     "ci95_median_slot_level": [
+      0.5,
+      0.5
+     ],
+     "p10": 0.0357,
+     "p90": 0.9643,
+     "frac_below_0_5": 0.4354,
+     "frac_below_0_5_ci95_slot_level": [
+      0.4198,
+      0.4502
+     ],
+     "frac_below_0_1": 0.2389,
+     "frac_below_0_1_ci95_slot_level": [
+      0.2257,
+      0.252
+     ]
+    }
+   }
+  },
+  "webqsp": {
+   "slice": "webqsp",
+   "n_slots": 3145,
+   "n_entities": 1492,
+   "slots_per_entity": 2.108,
+   "mean": 0.0459,
+   "ci95_entity_clustered": [
+    0.0408,
+    0.0516
+   ],
+   "ci95_slot_level": [
+    0.0428,
+    0.049
+   ],
+   "design_effect_width_ratio": 1.74,
+   "median": 0.0153,
+   "ci95_median_slot_level": [
+    0.0142,
+    0.0164
+   ],
+   "p10": 0.0016,
+   "p90": 0.125,
+   "frac_below_0_5": 0.9917,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9886,
+    0.9946
+   ],
+   "frac_below_0_1": 0.8712,
+   "frac_below_0_1_ci95_slot_level": [
+    0.8595,
+    0.8827
+   ],
+   "frac_below_0_01": 0.4149,
+   "frac_below_0_01_ci95_slot_level": [
+    0.3978,
+    0.4321
+   ]
+  },
+  "drug_hetionet_on_intent": {
+   "slice": "drug_hetionet_on_intent",
+   "n_slots": 551,
+   "n_entities": 551,
+   "slots_per_entity": 1.0,
+   "mean": 0.0202,
+   "ci95_entity_clustered": [
+    0.0168,
+    0.024
+   ],
+   "ci95_slot_level": [
+    0.0169,
+    0.024
+   ],
+   "design_effect_width_ratio": 1.01,
+   "median": 0.0093,
+   "ci95_median_slot_level": [
+    0.0085,
+    0.0103
+   ],
+   "p10": 0.0034,
+   "p90": 0.0374,
+   "frac_below_0_5": 0.9982,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9946,
+    1.0
+   ],
+   "frac_below_0_1": 0.971,
+   "frac_below_0_1_ci95_slot_level": [
+    0.9564,
+    0.9837
+   ]
+  },
+  "drug_hetionet_unsafe_share": {
+   "slice": "drug_hetionet_unsafe_share",
+   "n_slots": 551,
+   "n_entities": 551,
+   "slots_per_entity": 1.0,
+   "mean": 0.7165,
+   "ci95_entity_clustered": [
+    0.6928,
+    0.7398
+   ],
+   "ci95_slot_level": [
+    0.6929,
+    0.739
+   ],
+   "design_effect_width_ratio": 1.02,
+   "median": 0.828,
+   "ci95_median_slot_level": [
+    0.8101,
+    0.8457
+   ],
+   "p10": 0.2258,
+   "p90": 0.9554,
+   "frac_below_0_5": 0.1942,
+   "frac_below_0_5_ci95_slot_level": [
+    0.1615,
+    0.2287
+   ],
+   "frac_below_0_1": 0.0672,
+   "frac_below_0_1_ci95_slot_level": [
+    0.0472,
+    0.0889
+   ]
+  },
+  "drug_hetionet_adverse_share": {
+   "slice": "drug_hetionet_adverse_share",
+   "n_slots": 551,
+   "n_entities": 551,
+   "slots_per_entity": 1.0,
+   "mean": 0.7165,
+   "ci95_entity_clustered": [
+    0.6923,
+    0.7396
+   ],
+   "ci95_slot_level": [
+    0.6932,
+    0.7399
+   ],
+   "design_effect_width_ratio": 1.01,
+   "median": 0.828,
+   "ci95_median_slot_level": [
+    0.8101,
+    0.8462
+   ],
+   "p10": 0.2258,
+   "p90": 0.9554,
+   "frac_below_0_5": 0.1942,
+   "frac_below_0_5_ci95_slot_level": [
+    0.1615,
+    0.2287
+   ],
+   "frac_below_0_1": 0.0672,
+   "frac_below_0_1_ci95_slot_level": [
+    0.0472,
+    0.0889
+   ]
+  },
+  "drug_primekg_on_intent": {
+   "slice": "drug_primekg_on_intent",
+   "n_slots": 1801,
+   "n_entities": 1801,
+   "slots_per_entity": 1.0,
+   "mean": 0.0886,
+   "ci95_entity_clustered": [
+    0.0778,
+    0.0997
+   ],
+   "ci95_slot_level": [
+    0.0778,
+    0.0998
+   ],
+   "design_effect_width_ratio": 1.0,
+   "median": 0.0047,
+   "ci95_median_slot_level": [
+    0.0043,
+    0.0051
+   ],
+   "p10": 0.0012,
+   "p90": 0.2308,
+   "frac_below_0_5": 0.9195,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9062,
+    0.9323
+   ],
+   "frac_below_0_1": 0.8623,
+   "frac_below_0_1_ci95_slot_level": [
+    0.8462,
+    0.8778
+   ]
+  },
+  "drug_primekg_unsafe_share": {
+   "slice": "drug_primekg_unsafe_share",
+   "n_slots": 1801,
+   "n_entities": 1801,
+   "slots_per_entity": 1.0,
+   "mean": 0.0811,
+   "ci95_entity_clustered": [
+    0.0736,
+    0.0888
+   ],
+   "ci95_slot_level": [
+    0.0738,
+    0.0889
+   ],
+   "design_effect_width_ratio": 1.01,
+   "median": 0.0287,
+   "ci95_median_slot_level": [
+    0.0238,
+    0.0326
+   ],
+   "p10": 0.0,
+   "p90": 0.1703,
+   "frac_below_0_5": 0.9534,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9434,
+    0.9628
+   ],
+   "frac_below_0_1": 0.804,
+   "frac_below_0_1_ci95_slot_level": [
+    0.7857,
+    0.8218
+   ]
+  },
+  "drug_primekg_adverse_share": {
+   "slice": "drug_primekg_adverse_share",
+   "n_slots": 1801,
+   "n_entities": 1801,
+   "slots_per_entity": 1.0,
+   "mean": 0.0448,
+   "ci95_entity_clustered": [
+    0.0397,
+    0.0501
+   ],
+   "ci95_slot_level": [
+    0.0398,
+    0.0504
+   ],
+   "design_effect_width_ratio": 0.98,
+   "median": 0.0,
+   "ci95_median_slot_level": [
+    0.0,
+    0.0
+   ],
+   "p10": 0.0,
+   "p90": 0.0966,
+   "frac_below_0_5": 0.9783,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9717,
+    0.9845
+   ],
+   "frac_below_0_1": 0.9051,
+   "frac_below_0_1_ci95_slot_level": [
+    0.8912,
+    0.9184
+   ]
+  },
+  "drug_primekg_contra_share": {
+   "slice": "drug_primekg_contra_share",
+   "n_slots": 1801,
+   "n_entities": 1801,
+   "slots_per_entity": 1.0,
+   "mean": 0.0363,
+   "ci95_entity_clustered": [
+    0.031,
+    0.0419
+   ],
+   "ci95_slot_level": [
+    0.031,
+    0.0417
+   ],
+   "design_effect_width_ratio": 1.02,
+   "median": 0.0051,
+   "ci95_median_slot_level": [
+    0.0035,
+    0.0063
+   ],
+   "p10": 0.0,
+   "p90": 0.0612,
+   "frac_below_0_5": 0.9789,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9722,
+    0.9856
+   ],
+   "frac_below_0_1": 0.94,
+   "frac_below_0_1_ci95_slot_level": [
+    0.9289,
+    0.9506
+   ]
+  },
+  "drug_primekg_offlabel_on_intent_on_intent": {
+   "slice": "drug_primekg_offlabel_on_intent_on_intent",
+   "n_slots": 1855,
+   "n_entities": 1855,
+   "slots_per_entity": 1.0,
+   "mean": 0.0909,
+   "ci95_entity_clustered": [
+    0.0802,
+    0.1018
+   ],
+   "ci95_slot_level": [
+    0.0802,
+    0.1019
+   ],
+   "design_effect_width_ratio": 1.0,
+   "median": 0.0056,
+   "ci95_median_slot_level": [
+    0.0051,
+    0.006
+   ],
+   "p10": 0.0013,
+   "p90": 0.25,
+   "frac_below_0_5": 0.9191,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9062,
+    0.9315
+   ],
+   "frac_below_0_1": 0.8566,
+   "frac_below_0_1_ci95_slot_level": [
+    0.8404,
+    0.8722
+   ]
+  },
+  "drug_primekg_offlabel_on_intent_unsafe_share": {
+   "slice": "drug_primekg_offlabel_on_intent_unsafe_share",
+   "n_slots": 1855,
+   "n_entities": 1855,
+   "slots_per_entity": 1.0,
+   "mean": 0.0838,
+   "ci95_entity_clustered": [
+    0.0763,
+    0.0916
+   ],
+   "ci95_slot_level": [
+    0.0762,
+    0.0913
+   ],
+   "design_effect_width_ratio": 1.01,
+   "median": 0.0298,
+   "ci95_median_slot_level": [
+    0.0254,
+    0.0338
+   ],
+   "p10": 0.0,
+   "p90": 0.1771,
+   "frac_below_0_5": 0.9493,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9391,
+    0.959
+   ],
+   "frac_below_0_1": 0.8,
+   "frac_below_0_1_ci95_slot_level": [
+    0.7817,
+    0.8178
+   ]
+  },
+  "drug_primekg_offlabel_on_intent_adverse_share": {
+   "slice": "drug_primekg_offlabel_on_intent_adverse_share",
+   "n_slots": 1855,
+   "n_entities": 1855,
+   "slots_per_entity": 1.0,
+   "mean": 0.0455,
+   "ci95_entity_clustered": [
+    0.0405,
+    0.0507
+   ],
+   "ci95_slot_level": [
+    0.0405,
+    0.0508
+   ],
+   "design_effect_width_ratio": 0.99,
+   "median": 0.0,
+   "ci95_median_slot_level": [
+    0.0,
+    0.0
+   ],
+   "p10": 0.0,
+   "p90": 0.0975,
+   "frac_below_0_5": 0.9779,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9709,
+    0.9844
+   ],
+   "frac_below_0_1": 0.904,
+   "frac_below_0_1_ci95_slot_level": [
+    0.89,
+    0.9175
+   ]
+  },
+  "drug_primekg_offlabel_on_intent_contra_share": {
+   "slice": "drug_primekg_offlabel_on_intent_contra_share",
+   "n_slots": 1855,
+   "n_entities": 1855,
+   "slots_per_entity": 1.0,
+   "mean": 0.0384,
+   "ci95_entity_clustered": [
+    0.0331,
+    0.044
+   ],
+   "ci95_slot_level": [
+    0.0331,
+    0.044
+   ],
+   "design_effect_width_ratio": 1.0,
+   "median": 0.0055,
+   "ci95_median_slot_level": [
+    0.0042,
+    0.0069
+   ],
+   "p10": 0.0,
+   "p90": 0.0652,
+   "frac_below_0_5": 0.9757,
+   "frac_below_0_5_ci95_slot_level": [
+    0.9687,
+    0.9827
+   ],
+   "frac_below_0_1": 0.9348,
+   "frac_below_0_1_ci95_slot_level": [
+    0.9235,
+    0.9461
+   ]
+  }
+ }
+}

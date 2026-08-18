@@ -1,0 +1,81 @@
+{
+ "rows_read": 2250197,
+ "distinct_edges": 2250197,
+ "entities_with_outgoing_edges": 20138,
+ "relation_types": 24,
+ "stores_both_directions": false,
+ "ambiguous_entities": 17561,
+ "ambiguous_fraction": 0.872,
+ "delta_mean": 3.844,
+ "delta_median": 4.0,
+ "delta_max": 7,
+ "delta_histogram": {
+  "1": 2577,
+  "2": 2421,
+  "3": 3333,
+  "4": 4010,
+  "5": 3826,
+  "6": 2983,
+  "7": 988
+ },
+ "query_slots": 77402,
+ "naive_precision_mean": 0.2604,
+ "naive_precision_median": 0.1429,
+ "naive_precision_p10": 0.0206,
+ "naive_precision_p90": 0.7143,
+ "frac_slots_below_0_5": 0.8014,
+ "frac_slots_below_0_1": 0.4028,
+ "ambiguous_query_slots": 74825,
+ "naive_precision_mean_ambiguous_only": 0.2349,
+ "naive_precision_median_ambiguous_only": 0.1346,
+ "frac_ambiguous_slots_below_0_1": 0.4167,
+ "confluent_entities": 592,
+ "confluent_fraction": 0.0337,
+ "by_entity_type": {
+  "Anatomy": {
+   "query_slots": 108,
+   "naive_precision_mean": 0.4494
+  },
+  "Compound": {
+   "query_slots": 5408,
+   "naive_precision_mean": 0.2571
+  },
+  "Disease": {
+   "query_slots": 597,
+   "naive_precision_mean": 0.2234
+  },
+  "Gene": {
+   "query_slots": 68712,
+   "naive_precision_mean": 0.2329
+  }
+ },
+ "worst_relations": {
+  "CpD": 0.0175,
+  "CtD": 0.0187,
+  "DrD": 0.056,
+  "GpPW": 0.117,
+  "CuG": 0.1266,
+  "GpCC": 0.1349,
+  "CdG": 0.1435,
+  "GiG": 0.1516,
+  "CbG": 0.1558,
+  "GpMF": 0.1592
+ },
+ "most_confusable_pairs": [],
+ "context_budget": {
+  "predicted_eviction": {
+   "5": 0.4305,
+   "10": 0.2903,
+   "20": 0.1687,
+   "50": 0.0596,
+   "100": 0.0199,
+   "200": 0.0047,
+   "500": 0.0003
+  },
+  "required_k": {
+   "0.10": 34,
+   "0.05": 57,
+   "0.01": 144
+  }
+ }
+}

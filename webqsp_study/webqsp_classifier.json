@@ -1,0 +1,107 @@
+{
+ "unconstrained": {
+  "n": 1081,
+  "accuracy": 0.6549,
+  "precision": 0.6853,
+  "precision_ci95": [
+   0.6577,
+   0.712
+  ],
+  "recall": 0.6824,
+  "naive_precision": 0.0452,
+  "precision_gain": 0.6401,
+  "precision_gain_ci95": [
+   0.6112,
+   0.668
+  ],
+  "empty_retrieval_rate": 0.3006
+ },
+ "constrained": {
+  "n": 1081,
+  "accuracy": 0.729,
+  "precision": 0.7628,
+  "precision_ci95": [
+   0.7377,
+   0.7879
+  ],
+  "recall": 0.7583,
+  "naive_precision": 0.0452,
+  "precision_gain": 0.7176,
+  "precision_gain_ci95": [
+   0.692,
+   0.7433
+  ],
+  "empty_retrieval_rate": 0.222
+ },
+ "constrained_accuracy_by_delta": {
+  "2-10": [
+   0.7872,
+   47
+  ],
+  "11-25": [
+   0.7191,
+   235
+  ],
+  "26-50": [
+   0.7047,
+   342
+  ],
+  "51+": [
+   0.7462,
+   457
+  ]
+ },
+ "stability": {
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "train_subsample": 0.9,
+  "unconstrained_accuracy": {
+   "mean": 0.6477,
+   "sd": 0.0031,
+   "min": 0.6448,
+   "max": 0.6531
+  },
+  "unconstrained_precision": {
+   "mean": 0.6792,
+   "sd": 0.0031,
+   "min": 0.6747,
+   "max": 0.6844
+  },
+  "unconstrained_empty_retrieval_rate": {
+   "mean": 0.3064,
+   "sd": 0.0039,
+   "min": 0.2997,
+   "max": 0.3117
+  },
+  "constrained_accuracy": {
+   "mean": 0.7236,
+   "sd": 0.0059,
+   "min": 0.716,
+   "max": 0.7299
+  },
+  "constrained_precision": {
+   "mean": 0.758,
+   "sd": 0.0047,
+   "min": 0.7523,
+   "max": 0.7631
+  },
+  "constrained_empty_retrieval_rate": {
+   "mean": 0.2265,
+   "sd": 0.0051,
+   "min": 0.2211,
+   "max": 0.2331
+  }
+ },
+ "questions": 3145,
+ "train": 2064,
+ "test": 1081,
+ "relations": 276,
+ "mean_candidates": 51.42,
+ "test_topic_seen_in_train_fraction": 0.6318,
+ "split": "official WebQSP train+validation vs test, used as distributed"
+}

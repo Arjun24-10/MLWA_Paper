@@ -1,0 +1,27 @@
+# Raw knowledge graphs are not redistributed here.  See the README for where to get them.
+data/
+hetionet/
+primekg/
+webqsp/
+*/hetionet/
+*/primekg/
+*/webqsp/
+
+# Large intermediates: sentence embeddings and the generated question set.
+*.npy
+*.npz
+queries/
+*/queries/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Manuscript, review correspondence and drafts stay out of the artifact.
+*.docx
+*.pdf
+*.tex
+*.zip
+.claude/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use this software or its result files, please cite the paper below.
+title: Relation-type conflation in knowledge-graph-augmented retrieval
+abstract: >-
+  Census, retrieval comparison and context-budget code for a measurement study of
+  relation-type conflation in KG-RAG, together with a standalone tool that computes the
+  diagnosis for an arbitrary edge list.
+type: software
+authors:
+  - family-names: Krishnakumar
+    given-names: Arjun
+    affiliation: >-
+      Department of Computer Science and Engineering, Amrita School of Computing,
+      Amrita Vishwa Vidyapeetham, Coimbatore, India
+    email: cb.sc.u4cse23307@cb.students.amrita.edu
+  - family-names: Bagavathi Sivakumar
+    given-names: P.
+    affiliation: >-
+      Department of Computer Science and Engineering, Amrita School of Computing,
+      Amrita Vishwa Vidyapeetham, Coimbatore, India
+    email: pbsk@cb.amrita.edu
+version: 1.0.0
+date-released: 2026-08-18
+license: MIT
+# Fill both of these after the first GitHub release is archived on Zenodo:
+#   repository-code: [REPOSITORY URL TO BE INSERTED]
+#   doi: [ARCHIVE DOI TO BE INSERTED]
+keywords:
+  - retrieval-augmented generation
+  - knowledge graphs
+  - relation linking
+  - graph retrieval
+  - context budget
+preferred-citation:
+  type: article
+  title: >-
+    How much context does a knowledge graph force? Measuring relation-type conflation in
+    KG-RAG and predicting the retrieval budget it implies
+  authors:
+    - family-names: Krishnakumar
+      given-names: Arjun
+    - family-names: Bagavathi Sivakumar
+      given-names: P.
+  journal: Machine Learning with Applications
+  year: 2026
+  notes: Under review.

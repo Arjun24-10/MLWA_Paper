@@ -1,0 +1,927 @@
+{
+ "queries": 22955,
+ "entities": 3276,
+ "relations": 24,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "train_subsample": 0.9,
+ "held_out_families": [
+  "imperative",
+  "indirect"
+ ],
+ "protocols": {
+  "strict": {
+   "unconstrained": {
+    "accuracy": 0.3995,
+    "accuracy_sd": 0.0008,
+    "precision": 0.4036,
+    "precision_sd": 0.0008,
+    "recall": 0.4133,
+    "recall_sd": 0.0008,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.0878,
+    "precision_gain_sd": 0.0008,
+    "empty_retrieval_rate": 0.5808,
+    "empty_retrieval_rate_sd": 0.0008,
+    "n": 3248,
+    "precision_ci95": [
+     0.3862,
+     0.4196
+    ],
+    "precision_gain_ci95": [
+     0.0677,
+     0.1066
+    ],
+    "macro_f1": 0.3218
+   },
+   "constrained": {
+    "accuracy": 0.6433,
+    "accuracy_sd": 0.0002,
+    "precision": 0.6475,
+    "precision_sd": 0.0002,
+    "recall": 0.657,
+    "recall_sd": 0.0003,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.3317,
+    "precision_gain_sd": 0.0002,
+    "empty_retrieval_rate": 0.3344,
+    "empty_retrieval_rate_sd": 0.0005,
+    "n": 3248,
+    "precision_ci95": [
+     0.6313,
+     0.664
+    ],
+    "precision_gain_ci95": [
+     0.3142,
+     0.3498
+    ],
+    "macro_f1": 0.5501
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     392
+    ],
+    "2": [
+     0.7348,
+     132
+    ],
+    "3": [
+     0.6158,
+     406
+    ],
+    "4": [
+     0.6375,
+     720
+    ],
+    "5": [
+     0.5602,
+     664
+    ],
+    "6": [
+     0.5568,
+     740
+    ],
+    "7": [
+     0.5515,
+     194
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     0.7311,
+     238
+    ],
+    "Compound": [
+     0.5288,
+     1214
+    ],
+    "Disease": [
+     0.6485,
+     404
+    ],
+    "Gene": [
+     0.6872,
+     1218
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     174
+    ]
+   },
+   "errors_total": 1159,
+   "errors_within_confusable_group": 281,
+   "errors_within_confusable_fraction": 0.2425,
+   "top_confusions": {
+    "GpPW->GpMF": 70,
+    "GpBP->GpPW": 51,
+    "AuG->AeG": 32,
+    "AdG->AeG": 32,
+    "CpD->CtD": 23,
+    "DdG->DuG": 16,
+    "CtD->CpD": 14,
+    "GpPW->GpCC": 10,
+    "CuG->CdG": 8,
+    "CdG->CuG": 7,
+    "GiG->GcG": 6,
+    "DaG->DuG": 5
+   },
+   "train_queries": 8901
+  },
+  "strict_masked": {
+   "unconstrained": {
+    "accuracy": 0.3781,
+    "accuracy_sd": 0.0,
+    "precision": 0.3801,
+    "precision_sd": 0.0,
+    "recall": 0.385,
+    "recall_sd": 0.0,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.0644,
+    "precision_gain_sd": 0.0,
+    "empty_retrieval_rate": 0.6121,
+    "empty_retrieval_rate_sd": 0.0,
+    "n": 3248,
+    "precision_ci95": [
+     0.3636,
+     0.3969
+    ],
+    "precision_gain_ci95": [
+     0.0441,
+     0.0841
+    ],
+    "macro_f1": 0.3131
+   },
+   "constrained": {
+    "accuracy": 0.6243,
+    "accuracy_sd": 0.0031,
+    "precision": 0.6286,
+    "precision_sd": 0.0031,
+    "recall": 0.6382,
+    "recall_sd": 0.0031,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.3129,
+    "precision_gain_sd": 0.0031,
+    "empty_retrieval_rate": 0.3527,
+    "empty_retrieval_rate_sd": 0.0042,
+    "n": 3248,
+    "precision_ci95": [
+     0.6108,
+     0.6433
+    ],
+    "precision_gain_ci95": [
+     0.2937,
+     0.3289
+    ],
+    "macro_f1": 0.5252
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     392
+    ],
+    "2": [
+     0.7424,
+     132
+    ],
+    "3": [
+     0.5887,
+     406
+    ],
+    "4": [
+     0.5847,
+     720
+    ],
+    "5": [
+     0.5497,
+     664
+    ],
+    "6": [
+     0.5419,
+     740
+    ],
+    "7": [
+     0.5515,
+     194
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     0.7311,
+     238
+    ],
+    "Compound": [
+     0.5025,
+     1214
+    ],
+    "Disease": [
+     0.5594,
+     404
+    ],
+    "Gene": [
+     0.6888,
+     1218
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     174
+    ]
+   },
+   "errors_total": 1225,
+   "errors_within_confusable_group": 273,
+   "errors_within_confusable_fraction": 0.2229,
+   "top_confusions": {
+    "GpPW->GpMF": 70,
+    "GpBP->GpPW": 51,
+    "AuG->AeG": 32,
+    "AdG->AeG": 32,
+    "CpD->CtD": 23,
+    "DdG->DuG": 17,
+    "CtD->CpD": 14,
+    "CdG->CuG": 10,
+    "GpPW->GpCC": 10,
+    "GiG->GcG": 6,
+    "GiG->Gr>G": 6,
+    "GpPW->GpBP": 2
+   },
+   "train_queries": 8901
+  },
+  "family": {
+   "unconstrained": {
+    "accuracy": 0.4103,
+    "accuracy_sd": 0.0015,
+    "precision": 0.4137,
+    "precision_sd": 0.0016,
+    "recall": 0.421,
+    "recall_sd": 0.0016,
+    "naive_precision": 0.3142,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.0995,
+    "precision_gain_sd": 0.0015,
+    "empty_retrieval_rate": 0.574,
+    "empty_retrieval_rate_sd": 0.0015,
+    "n": 9182,
+    "precision_ci95": [
+     0.4026,
+     0.4228
+    ],
+    "precision_gain_ci95": [
+     0.0868,
+     0.1098
+    ],
+    "macro_f1": 0.3342
+   },
+   "constrained": {
+    "accuracy": 0.6596,
+    "accuracy_sd": 0.0098,
+    "precision": 0.6632,
+    "precision_sd": 0.0098,
+    "recall": 0.6705,
+    "recall_sd": 0.0098,
+    "naive_precision": 0.3142,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.3491,
+    "precision_gain_sd": 0.0098,
+    "empty_retrieval_rate": 0.3198,
+    "empty_retrieval_rate_sd": 0.0099,
+    "n": 9182,
+    "precision_ci95": [
+     0.6563,
+     0.6754
+    ],
+    "precision_gain_ci95": [
+     0.3412,
+     0.3625
+    ],
+    "macro_f1": 0.5827
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     1106
+    ],
+    "2": [
+     0.831,
+     432
+    ],
+    "3": [
+     0.6543,
+     1128
+    ],
+    "4": [
+     0.6544,
+     2034
+    ],
+    "5": [
+     0.577,
+     1858
+    ],
+    "6": [
+     0.5705,
+     2058
+    ],
+    "7": [
+     0.5777,
+     566
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     0.7692,
+     624
+    ],
+    "Compound": [
+     0.5476,
+     3406
+    ],
+    "Disease": [
+     0.67,
+     1200
+    ],
+    "Gene": [
+     0.7126,
+     3458
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     494
+    ]
+   },
+   "errors_total": 3075,
+   "errors_within_confusable_group": 764,
+   "errors_within_confusable_fraction": 0.2485,
+   "top_confusions": {
+    "GpPW->GpMF": 212,
+    "GpBP->GpPW": 129,
+    "AuG->AeG": 72,
+    "AdG->AeG": 72,
+    "DuG->DdG": 65,
+    "CpD->CtD": 57,
+    "CtD->CpD": 37,
+    "DaG->DdG": 34,
+    "GpPW->GpCC": 20,
+    "CuG->CdG": 17,
+    "DdG->DuG": 15,
+    "GiG->GcG": 10
+   },
+   "train_queries": 13773
+  },
+  "family_masked": {
+   "unconstrained": {
+    "accuracy": 0.3877,
+    "accuracy_sd": 0.0132,
+    "precision": 0.3894,
+    "precision_sd": 0.0132,
+    "recall": 0.3931,
+    "recall_sd": 0.0132,
+    "naive_precision": 0.3142,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.0752,
+    "precision_gain_sd": 0.0132,
+    "empty_retrieval_rate": 0.6044,
+    "empty_retrieval_rate_sd": 0.0132,
+    "n": 9182,
+    "precision_ci95": [
+     0.3687,
+     0.3886
+    ],
+    "precision_gain_ci95": [
+     0.0521,
+     0.0763
+    ],
+    "macro_f1": 0.3429
+   },
+   "constrained": {
+    "accuracy": 0.632,
+    "accuracy_sd": 0.0062,
+    "precision": 0.6356,
+    "precision_sd": 0.0061,
+    "recall": 0.6428,
+    "recall_sd": 0.0062,
+    "naive_precision": 0.3142,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.3214,
+    "precision_gain_sd": 0.0062,
+    "empty_retrieval_rate": 0.3474,
+    "empty_retrieval_rate_sd": 0.0055,
+    "n": 9182,
+    "precision_ci95": [
+     0.633,
+     0.6526
+    ],
+    "precision_gain_ci95": [
+     0.3185,
+     0.3392
+    ],
+    "macro_f1": 0.5515
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     1106
+    ],
+    "2": [
+     0.7847,
+     432
+    ],
+    "3": [
+     0.6152,
+     1128
+    ],
+    "4": [
+     0.6185,
+     2034
+    ],
+    "5": [
+     0.5474,
+     1858
+    ],
+    "6": [
+     0.5496,
+     2058
+    ],
+    "7": [
+     0.5724,
+     566
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     0.7692,
+     624
+    ],
+    "Compound": [
+     0.4991,
+     3406
+    ],
+    "Disease": [
+     0.6717,
+     1200
+    ],
+    "Gene": [
+     0.6909,
+     3458
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     494
+    ]
+   },
+   "errors_total": 3313,
+   "errors_within_confusable_group": 765,
+   "errors_within_confusable_fraction": 0.2309,
+   "top_confusions": {
+    "GpPW->GpMF": 212,
+    "GpBP->GpPW": 129,
+    "DuG->DdG": 84,
+    "AuG->AeG": 72,
+    "AdG->AeG": 72,
+    "CpD->CtD": 57,
+    "DaG->DdG": 44,
+    "CtD->CpD": 37,
+    "GpPW->GpCC": 20,
+    "CuG->CdG": 14,
+    "GiG->GcG": 10,
+    "GiG->Gr>G": 8
+   },
+   "train_queries": 13773
+  },
+  "entity": {
+   "unconstrained": {
+    "accuracy": 0.9966,
+    "accuracy_sd": 0.0001,
+    "precision": 0.9966,
+    "precision_sd": 0.0001,
+    "recall": 0.9966,
+    "recall_sd": 0.0001,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6809,
+    "precision_gain_sd": 0.0001,
+    "empty_retrieval_rate": 0.0034,
+    "empty_retrieval_rate_sd": 0.0001,
+    "n": 8120,
+    "precision_ci95": [
+     0.9953,
+     0.9979
+    ],
+    "precision_gain_ci95": [
+     0.6731,
+     0.6886
+    ],
+    "macro_f1": 0.9867
+   },
+   "constrained": {
+    "accuracy": 1.0,
+    "accuracy_sd": 0.0,
+    "precision": 1.0,
+    "precision_sd": 0.0,
+    "recall": 1.0,
+    "recall_sd": 0.0,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6842,
+    "precision_gain_sd": 0.0,
+    "empty_retrieval_rate": 0.0,
+    "empty_retrieval_rate_sd": 0.0,
+    "n": 8120,
+    "precision_ci95": [
+     1.0,
+     1.0
+    ],
+    "precision_gain_ci95": [
+     0.6765,
+     0.6918
+    ],
+    "macro_f1": 1.0
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     980
+    ],
+    "2": [
+     1.0,
+     330
+    ],
+    "3": [
+     1.0,
+     1015
+    ],
+    "4": [
+     1.0,
+     1800
+    ],
+    "5": [
+     1.0,
+     1660
+    ],
+    "6": [
+     1.0,
+     1850
+    ],
+    "7": [
+     1.0,
+     485
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     1.0,
+     595
+    ],
+    "Compound": [
+     1.0,
+     3035
+    ],
+    "Disease": [
+     1.0,
+     1010
+    ],
+    "Gene": [
+     1.0,
+     3045
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     435
+    ]
+   },
+   "errors_total": 0,
+   "errors_within_confusable_group": 0,
+   "errors_within_confusable_fraction": 0.0,
+   "top_confusions": {},
+   "train_queries": 14835
+  },
+  "entity_masked": {
+   "unconstrained": {
+    "accuracy": 0.9961,
+    "accuracy_sd": 0.0,
+    "precision": 0.9961,
+    "precision_sd": 0.0,
+    "recall": 0.9961,
+    "recall_sd": 0.0,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6803,
+    "precision_gain_sd": 0.0,
+    "empty_retrieval_rate": 0.0039,
+    "empty_retrieval_rate_sd": 0.0,
+    "n": 8120,
+    "precision_ci95": [
+     0.9947,
+     0.9974
+    ],
+    "precision_gain_ci95": [
+     0.6726,
+     0.688
+    ],
+    "macro_f1": 0.9836
+   },
+   "constrained": {
+    "accuracy": 1.0,
+    "accuracy_sd": 0.0,
+    "precision": 1.0,
+    "precision_sd": 0.0,
+    "recall": 1.0,
+    "recall_sd": 0.0,
+    "naive_precision": 0.3158,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6842,
+    "precision_gain_sd": 0.0,
+    "empty_retrieval_rate": 0.0,
+    "empty_retrieval_rate_sd": 0.0,
+    "n": 8120,
+    "precision_ci95": [
+     1.0,
+     1.0
+    ],
+    "precision_gain_ci95": [
+     0.6765,
+     0.6918
+    ],
+    "macro_f1": 1.0
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     980
+    ],
+    "2": [
+     1.0,
+     330
+    ],
+    "3": [
+     1.0,
+     1015
+    ],
+    "4": [
+     1.0,
+     1800
+    ],
+    "5": [
+     1.0,
+     1660
+    ],
+    "6": [
+     1.0,
+     1850
+    ],
+    "7": [
+     1.0,
+     485
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     1.0,
+     595
+    ],
+    "Compound": [
+     1.0,
+     3035
+    ],
+    "Disease": [
+     1.0,
+     1010
+    ],
+    "Gene": [
+     1.0,
+     3045
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     435
+    ]
+   },
+   "errors_total": 0,
+   "errors_within_confusable_group": 0,
+   "errors_within_confusable_fraction": 0.0,
+   "top_confusions": {},
+   "train_queries": 14835
+  },
+  "random": {
+   "unconstrained": {
+    "accuracy": 0.9993,
+    "accuracy_sd": 0.0002,
+    "precision": 0.9993,
+    "precision_sd": 0.0002,
+    "recall": 0.9993,
+    "recall_sd": 0.0002,
+    "naive_precision": 0.3232,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6761,
+    "precision_gain_sd": 0.0002,
+    "empty_retrieval_rate": 0.0007,
+    "empty_retrieval_rate_sd": 0.0002,
+    "n": 8035,
+    "precision_ci95": [
+     0.999,
+     0.9999
+    ],
+    "precision_gain_ci95": [
+     0.6685,
+     0.6838
+    ],
+    "macro_f1": 0.9962
+   },
+   "constrained": {
+    "accuracy": 1.0,
+    "accuracy_sd": 0.0,
+    "precision": 1.0,
+    "precision_sd": 0.0,
+    "recall": 1.0,
+    "recall_sd": 0.0,
+    "naive_precision": 0.3232,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6768,
+    "precision_gain_sd": 0.0,
+    "empty_retrieval_rate": 0.0,
+    "empty_retrieval_rate_sd": 0.0,
+    "n": 8035,
+    "precision_ci95": [
+     1.0,
+     1.0
+    ],
+    "precision_gain_ci95": [
+     0.6691,
+     0.6843
+    ],
+    "macro_f1": 1.0
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     1016
+    ],
+    "2": [
+     1.0,
+     387
+    ],
+    "3": [
+     1.0,
+     1010
+    ],
+    "4": [
+     1.0,
+     1747
+    ],
+    "5": [
+     1.0,
+     1620
+    ],
+    "6": [
+     1.0,
+     1756
+    ],
+    "7": [
+     1.0,
+     499
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     1.0,
+     563
+    ],
+    "Compound": [
+     1.0,
+     2969
+    ],
+    "Disease": [
+     1.0,
+     1019
+    ],
+    "Gene": [
+     1.0,
+     3025
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     459
+    ]
+   },
+   "errors_total": 0,
+   "errors_within_confusable_group": 0,
+   "errors_within_confusable_fraction": 0.0,
+   "top_confusions": {},
+   "train_queries": 14920
+  },
+  "random_masked": {
+   "unconstrained": {
+    "accuracy": 0.9976,
+    "accuracy_sd": 0.0,
+    "precision": 0.9976,
+    "precision_sd": 0.0,
+    "recall": 0.9976,
+    "recall_sd": 0.0,
+    "naive_precision": 0.3232,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6745,
+    "precision_gain_sd": 0.0,
+    "empty_retrieval_rate": 0.0024,
+    "empty_retrieval_rate_sd": 0.0,
+    "n": 8035,
+    "precision_ci95": [
+     0.9965,
+     0.9986
+    ],
+    "precision_gain_ci95": [
+     0.6665,
+     0.682
+    ],
+    "macro_f1": 0.9878
+   },
+   "constrained": {
+    "accuracy": 1.0,
+    "accuracy_sd": 0.0,
+    "precision": 1.0,
+    "precision_sd": 0.0,
+    "recall": 1.0,
+    "recall_sd": 0.0,
+    "naive_precision": 0.3232,
+    "naive_precision_sd": 0.0,
+    "precision_gain": 0.6768,
+    "precision_gain_sd": 0.0,
+    "empty_retrieval_rate": 0.0,
+    "empty_retrieval_rate_sd": 0.0,
+    "n": 8035,
+    "precision_ci95": [
+     1.0,
+     1.0
+    ],
+    "precision_gain_ci95": [
+     0.6691,
+     0.6843
+    ],
+    "macro_f1": 1.0
+   },
+   "constrained_accuracy_by_delta": {
+    "1": [
+     1.0,
+     1016
+    ],
+    "2": [
+     1.0,
+     387
+    ],
+    "3": [
+     1.0,
+     1010
+    ],
+    "4": [
+     1.0,
+     1747
+    ],
+    "5": [
+     1.0,
+     1620
+    ],
+    "6": [
+     1.0,
+     1756
+    ],
+    "7": [
+     1.0,
+     499
+    ]
+   },
+   "constrained_accuracy_by_entity_type": {
+    "Anatomy": [
+     1.0,
+     563
+    ],
+    "Compound": [
+     1.0,
+     2969
+    ],
+    "Disease": [
+     1.0,
+     1019
+    ],
+    "Gene": [
+     1.0,
+     3025
+    ],
+    "Pharmacologic Class": [
+     1.0,
+     459
+    ]
+   },
+   "errors_total": 0,
+   "errors_within_confusable_group": 0,
+   "errors_within_confusable_fraction": 0.0,
+   "top_confusions": {},
+   "train_queries": 14920
+  }
+ }
+}

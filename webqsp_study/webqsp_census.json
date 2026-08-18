@@ -1,0 +1,47 @@
+{
+ "graph": "Freebase (WebQSP 2-hop subgraphs)",
+ "source": "rmanluo/RoG-webqsp",
+ "questions_total": 4700,
+ "questions_with_1hop_gold": 3145,
+ "questions_dropped_no_1hop_gold": 1555,
+ "coverage": 0.6691,
+ "gold_relation_derivation": "relation connecting topic entity to the most answer entities in one hop; weak supervision, same procedure as RoG and GNN-RAG",
+ "distinct_relations": 276,
+ "ambiguous_fraction": 1.0,
+ "delta_mean": 51.424,
+ "delta_median": 40,
+ "delta_p90": 102,
+ "delta_max": 186,
+ "reachable_mean": 508.6,
+ "reachable_median": 214,
+ "naive_precision_mean": 0.0459,
+ "naive_precision_median": 0.0153,
+ "naive_precision_p10": 0.0016,
+ "naive_precision_p90": 0.125,
+ "frac_below_0_5": 0.9917,
+ "frac_below_0_1": 0.8712,
+ "frac_below_0_01": 0.4149,
+ "subgraph_edges_mean": 4543.8,
+ "precision_by_delta_bucket": {
+  "2-5": {
+   "n": 6,
+   "precision": 0.271
+  },
+  "6-10": {
+   "n": 109,
+   "precision": 0.2135
+  },
+  "11-25": {
+   "n": 734,
+   "precision": 0.0769
+  },
+  "26-50": {
+   "n": 1019,
+   "precision": 0.0392
+  },
+  "51+": {
+   "n": 1277,
+   "precision": 0.0179
+  }
+ }
+}

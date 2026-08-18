@@ -1,0 +1,242 @@
+{
+ "graph": "Hetionet v1.0",
+ "nodes_total": 47031,
+ "edges_total": 2250197,
+ "relation_types": 24,
+ "outgoing_definition": {
+  "entities_with_at_least_one_edge": 20138,
+  "ambiguous_entities": 17561,
+  "ambiguous_fraction": 0.872,
+  "delta_mean": 3.844,
+  "delta_median": 4.0,
+  "delta_max": 7,
+  "delta_histogram": {
+   "1": 2577,
+   "2": 2421,
+   "3": 3333,
+   "4": 4010,
+   "5": 3826,
+   "6": 2983,
+   "7": 988
+  },
+  "by_entity_type": {
+   "Anatomy": {
+    "entities": 241,
+    "ambiguous": 36,
+    "ambiguous_fraction": 0.1494,
+    "delta_mean": 1.299,
+    "delta_max": 3
+   },
+   "Compound": {
+    "entities": 1529,
+    "ambiguous": 1390,
+    "ambiguous_fraction": 0.9091,
+    "delta_mean": 3.628,
+    "delta_max": 7
+   },
+   "Disease": {
+    "entities": 136,
+    "ambiguous": 133,
+    "ambiguous_fraction": 0.9779,
+    "delta_mean": 4.412,
+    "delta_max": 6
+   },
+   "Gene": {
+    "entities": 17887,
+    "ambiguous": 16002,
+    "ambiguous_fraction": 0.8946,
+    "delta_mean": 3.947,
+    "delta_max": 7
+   },
+   "Pharmacologic Class": {
+    "entities": 345,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   }
+  },
+  "precision_census": {
+   "query_slots": 74825,
+   "ambiguous_entities": 17561,
+   "confluent_entities": 592,
+   "confluent_fraction": 0.0337,
+   "naive_precision_mean": 0.2349,
+   "naive_precision_ci95": [
+    0.2332,
+    0.2366
+   ],
+   "naive_precision_median": 0.1346,
+   "naive_precision_p10": 0.02,
+   "naive_precision_p90": 0.6364,
+   "leakage_rate_mean": 1.0,
+   "by_entity_type": {
+    "Anatomy": {
+     "query_slots": 108,
+     "naive_precision_mean": 0.4494,
+     "naive_precision_median": 0.3067
+    },
+    "Compound": {
+     "query_slots": 5408,
+     "naive_precision_mean": 0.2571,
+     "naive_precision_median": 0.087
+    },
+    "Disease": {
+     "query_slots": 597,
+     "naive_precision_mean": 0.2234,
+     "naive_precision_median": 0.1809
+    },
+    "Gene": {
+     "query_slots": 68712,
+     "naive_precision_mean": 0.2329,
+     "naive_precision_median": 0.1372
+    }
+   }
+  }
+ },
+ "incident_definition": {
+  "entities_with_at_least_one_edge": 45158,
+  "ambiguous_entities": 20729,
+  "ambiguous_fraction": 0.459,
+  "delta_mean": 4.601,
+  "delta_median": 1.0,
+  "delta_max": 19,
+  "delta_histogram": {
+   "1": 24429,
+   "2": 662,
+   "3": 855,
+   "4": 1206,
+   "5": 1513,
+   "6": 1700,
+   "7": 1866,
+   "8": 1892,
+   "9": 1966,
+   "10": 1908,
+   "11": 1869,
+   "12": 1685,
+   "13": 1345,
+   "14": 1073,
+   "15": 654,
+   "16": 354,
+   "17": 132,
+   "18": 42,
+   "19": 7
+  },
+  "by_entity_type": {
+   "Anatomy": {
+    "entities": 400,
+    "ambiguous": 239,
+    "ambiguous_fraction": 0.5975,
+    "delta_mean": 1.778,
+    "delta_max": 4
+   },
+   "Biological Process": {
+    "entities": 11381,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   },
+   "Cellular Component": {
+    "entities": 1391,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   },
+   "Compound": {
+    "entities": 1538,
+    "ambiguous": 1479,
+    "ambiguous_fraction": 0.9616,
+    "delta_mean": 4.763,
+    "delta_max": 9
+   },
+   "Disease": {
+    "entities": 136,
+    "ambiguous": 134,
+    "ambiguous_fraction": 0.9853,
+    "delta_mean": 6.125,
+    "delta_max": 9
+   },
+   "Gene": {
+    "entities": 19145,
+    "ambiguous": 18877,
+    "ambiguous_fraction": 0.986,
+    "delta_mean": 9.139,
+    "delta_max": 19
+   },
+   "Molecular Function": {
+    "entities": 2884,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   },
+   "Pathway": {
+    "entities": 1822,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   },
+   "Pharmacologic Class": {
+    "entities": 345,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   },
+   "Side Effect": {
+    "entities": 5701,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   },
+   "Symptom": {
+    "entities": 415,
+    "ambiguous": 0,
+    "ambiguous_fraction": 0.0,
+    "delta_mean": 1,
+    "delta_max": 1
+   }
+  },
+  "precision_census": {
+   "query_slots": 183343,
+   "ambiguous_entities": 20729,
+   "confluent_entities": 16054,
+   "confluent_fraction": 0.7745,
+   "naive_precision_mean": 0.1218,
+   "naive_precision_ci95": [
+    0.121,
+    0.1226
+   ],
+   "naive_precision_median": 0.0541,
+   "naive_precision_p10": 0.0086,
+   "naive_precision_p90": 0.3415,
+   "leakage_rate_mean": 1.0,
+   "by_entity_type": {
+    "Anatomy": {
+     "query_slots": 550,
+     "naive_precision_mean": 0.4573,
+     "naive_precision_median": 0.3919
+    },
+    "Compound": {
+     "query_slots": 7266,
+     "naive_precision_mean": 0.2036,
+     "naive_precision_median": 0.0556
+    },
+    "Disease": {
+     "query_slots": 831,
+     "naive_precision_mean": 0.1617,
+     "naive_precision_median": 0.0889
+    },
+    "Gene": {
+     "query_slots": 174696,
+     "naive_precision_mean": 0.1172,
+     "naive_precision_median": 0.0536
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "seed": 20260809,
+ "queries": 22955,
+ "ambiguous_queries": 20190,
+ "ambiguous_fraction": 0.8795,
+ "entities": 3276,
+ "held_out_families": [
+  "imperative",
+  "indirect"
+ ],
+ "test_entity_fraction": 0.35,
+ "max_entities_per_relation": 160,
+ "per_relation": {
+  "AdG": {
+   "train_entities": 20,
+   "test_entities": 16,
+   "available": 36
+  },
+  "AeG": {
+   "train_entities": 153,
+   "test_entities": 87,
+   "available": 241
+  },
+  "AuG": {
+   "train_entities": 20,
+   "test_entities": 16,
+   "available": 36
+  },
+  "CbG": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 1389
+  },
+  "CcSE": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 1071
+  },
+  "CdG": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 734
+  },
+  "CpD": {
+   "train_entities": 136,
+   "test_entities": 85,
+   "available": 221
+  },
+  "CrC": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 1042
+  },
+  "CtD": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 387
+  },
+  "CuG": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 703
+  },
+  "DaG": {
+   "train_entities": 90,
+   "test_entities": 44,
+   "available": 134
+  },
+  "DdG": {
+   "train_entities": 27,
+   "test_entities": 17,
+   "available": 44
+  },
+  "DlA": {
+   "train_entities": 90,
+   "test_entities": 43,
+   "available": 133
+  },
+  "DpS": {
+   "train_entities": 90,
+   "test_entities": 43,
+   "available": 133
+  },
+  "DrD": {
+   "train_entities": 74,
+   "test_entities": 38,
+   "available": 112
+  },
+  "DuG": {
+   "train_entities": 27,
+   "test_entities": 17,
+   "available": 44
+  },
+  "GcG": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 9043
+  },
+  "GiG": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 9526
+  },
+  "GpBP": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 14772
+  },
+  "GpCC": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 10580
+  },
+  "GpMF": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 13063
+  },
+  "GpPW": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 8979
+  },
+  "Gr>G": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 4634
+  },
+  "PCiC": {
+   "train_entities": 160,
+   "test_entities": 87,
+   "available": 345
+  }
+ },
+ "mean_naive_precision": 0.3142,
+ "mean_candidates": 4.257
+}

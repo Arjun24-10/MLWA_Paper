@@ -1,0 +1,182 @@
+{
+ "graph": "PrimeKG",
+ "nodes_total": 129375,
+ "edge_rows_read": 8100498,
+ "edges_distinct": 8100128,
+ "edges_reciprocated": 8100128,
+ "stores_both_directions": true,
+ "relation_types": 30,
+ "outgoing_definition": {
+  "entities_with_at_least_one_edge": 129375,
+  "ambiguous_entities": 64131,
+  "ambiguous_fraction": 0.4957,
+  "delta_mean": 2.244,
+  "delta_median": 1,
+  "delta_max": 11,
+  "delta_histogram": {
+   "1": 65244,
+   "2": 35211,
+   "3": 7275,
+   "4": 3941,
+   "5": 4120,
+   "6": 5004,
+   "7": 4318,
+   "8": 2647,
+   "9": 1184,
+   "10": 376,
+   "11": 55
+  },
+  "by_entity_type": {
+   "anatomy": {
+    "entities": 14035,
+    "ambiguous": 160,
+    "ambiguous_fraction": 0.0114,
+    "delta_mean": 1.016,
+    "delta_max": 3
+   },
+   "biological_process": {
+    "entities": 28642,
+    "ambiguous": 12524,
+    "ambiguous_fraction": 0.4373,
+    "delta_mean": 1.449,
+    "delta_max": 3
+   },
+   "cellular_component": {
+    "entities": 4176,
+    "ambiguous": 1758,
+    "ambiguous_fraction": 0.421,
+    "delta_mean": 1.421,
+    "delta_max": 3
+   },
+   "disease": {
+    "entities": 17080,
+    "ambiguous": 9068,
+    "ambiguous_fraction": 0.5309,
+    "delta_mean": 1.969,
+    "delta_max": 8
+   },
+   "drug": {
+    "entities": 7957,
+    "ambiguous": 3149,
+    "ambiguous_fraction": 0.3958,
+    "delta_mean": 1.916,
+    "delta_max": 6
+   },
+   "effect/phenotype": {
+    "entities": 15311,
+    "ambiguous": 9065,
+    "ambiguous_fraction": 0.5921,
+    "delta_mean": 1.712,
+    "delta_max": 5
+   },
+   "exposure": {
+    "entities": 818,
+    "ambiguous": 430,
+    "ambiguous_fraction": 0.5257,
+    "delta_mean": 1.989,
+    "delta_max": 6
+   },
+   "gene/protein": {
+    "entities": 27671,
+    "ambiguous": 21584,
+    "ambiguous_fraction": 0.78,
+    "delta_mean": 4.763,
+    "delta_max": 11
+   },
+   "molecular_function": {
+    "entities": 11169,
+    "ambiguous": 4373,
+    "ambiguous_fraction": 0.3915,
+    "delta_mean": 1.393,
+    "delta_max": 3
+   },
+   "pathway": {
+    "entities": 2516,
+    "ambiguous": 2020,
+    "ambiguous_fraction": 0.8029,
+    "delta_mean": 1.803,
+    "delta_max": 2
+   }
+  },
+  "precision_census": {
+   "query_slots": 225058,
+   "ambiguous_entities": 64131,
+   "confluent_entities": 449,
+   "confluent_fraction": 0.007,
+   "naive_precision_mean": 0.285,
+   "naive_precision_ci95": [
+    0.2838,
+    0.2863
+   ],
+   "naive_precision_median": 0.1429,
+   "naive_precision_p10": 0.0122,
+   "naive_precision_p90": 0.8,
+   "frac_slots_below_0_5": 0.7133,
+   "frac_slots_below_0_1": 0.4463,
+   "leakage_rate_mean": 1.0,
+   "by_entity_type": {
+    "anatomy": {
+     "query_slots": 389,
+     "naive_precision_mean": 0.4113,
+     "naive_precision_median": 0.0416
+    },
+    "biological_process": {
+     "query_slots": 25385,
+     "naive_precision_mean": 0.4934,
+     "naive_precision_median": 0.5
+    },
+    "cellular_component": {
+     "query_slots": 3518,
+     "naive_precision_mean": 0.4997,
+     "naive_precision_median": 0.5
+    },
+    "disease": {
+     "query_slots": 25623,
+     "naive_precision_mean": 0.3542,
+     "naive_precision_median": 0.2143
+    },
+    "drug": {
+     "query_slots": 10436,
+     "naive_precision_mean": 0.3019,
+     "naive_precision_median": 0.0282
+    },
+    "effect/phenotype": {
+     "query_slots": 19968,
+     "naive_precision_mean": 0.4542,
+     "naive_precision_median": 0.5
+    },
+    "exposure": {
+     "query_slots": 1239,
+     "naive_precision_mean": 0.3471,
+     "naive_precision_median": 0.3077
+    },
+    "gene/protein": {
+     "query_slots": 125700,
+     "naive_precision_mean": 0.1717,
+     "naive_precision_median": 0.0519
+    },
+    "molecular_function": {
+     "query_slots": 8760,
+     "naive_precision_mean": 0.4992,
+     "naive_precision_median": 0.5
+    },
+    "pathway": {
+     "query_slots": 4040,
+     "naive_precision_mean": 0.5,
+     "naive_precision_median": 0.5
+    }
+   }
+  }
+ },
+ "incident_definition": {
+  "degenerate": true,
+  "reason": "graph stores both directions of every edge, so the stored-direction model is already the incident model; adding inverse labels would force delta >= 2 everywhere"
+ },
+ "queryable_types": [
+  "anatomy",
+  "disease",
+  "drug",
+  "exposure",
+  "gene/protein"
+ ]
+}

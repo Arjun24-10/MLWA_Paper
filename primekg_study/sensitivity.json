@@ -1,0 +1,268 @@
+{
+ "hetionet_stored": {
+  "types_present_in_ambiguous_slots": [
+   "Anatomy",
+   "Compound",
+   "Disease",
+   "Gene"
+  ],
+  "degree_identity": {
+   "ambiguous_entities": 17561,
+   "query_slots": 74825,
+   "mean_relation_degree_over_ambiguous": 4.2609,
+   "predicted_mean_precision": 0.2347,
+   "measured_mean_precision": 0.2349,
+   "entities_whose_slots_sum_to_one": 0.9663,
+   "mean_slot_sum": 1.0009
+  },
+  "definitions": {
+   "all_types": {
+    "query_slots": 74825,
+    "entities": 17561,
+    "mean": 0.2349,
+    "median": 0.1346,
+    "frac_below_0_5": 0.829,
+    "frac_below_0_1": 0.4167
+   },
+   "paper": {
+    "query_slots": 74825,
+    "entities": 17561,
+    "mean": 0.2349,
+    "median": 0.1346,
+    "frac_below_0_5": 0.829,
+    "frac_below_0_1": 0.4167
+   },
+   "core_three": {
+    "query_slots": 74717,
+    "entities": 17525,
+    "mean": 0.2346,
+    "median": 0.134,
+    "frac_below_0_5": 0.8293,
+    "frac_below_0_1": 0.4173
+   },
+   "drop_Anatomy": {
+    "query_slots": 74717,
+    "entities": 17525,
+    "mean": 0.2346,
+    "median": 0.134,
+    "frac_below_0_5": 0.8293,
+    "frac_below_0_1": 0.4173
+   },
+   "drop_Compound": {
+    "query_slots": 69417,
+    "entities": 16171,
+    "mean": 0.2332,
+    "median": 0.1379,
+    "frac_below_0_5": 0.8332,
+    "frac_below_0_1": 0.4085
+   },
+   "drop_Disease": {
+    "query_slots": 74228,
+    "entities": 17428,
+    "mean": 0.235,
+    "median": 0.1341,
+    "frac_below_0_5": 0.8283,
+    "frac_below_0_1": 0.4171
+   },
+   "drop_Gene": {
+    "query_slots": 6113,
+    "entities": 1559,
+    "mean": 0.2572,
+    "median": 0.1,
+    "frac_below_0_5": 0.787,
+    "frac_below_0_1": 0.498
+   }
+  },
+  "mean_range_across_definitions": [
+   0.2332,
+   0.2572
+  ],
+  "max_shift_from_paper_definition": 0.0223,
+  "frac_below_0_5_holds_above_half_everywhere": true
+ },
+ "hetionet_incident": {
+  "types_present_in_ambiguous_slots": [
+   "Anatomy",
+   "Compound",
+   "Disease",
+   "Gene"
+  ],
+  "degree_identity": {
+   "ambiguous_entities": 20729,
+   "query_slots": 183343,
+   "mean_relation_degree_over_ambiguous": 8.8448,
+   "predicted_mean_precision": 0.1131,
+   "measured_mean_precision": 0.1218,
+   "entities_whose_slots_sum_to_one": 0.2255,
+   "mean_slot_sum": 1.0774
+  },
+  "definitions": {
+   "all_types": {
+    "query_slots": 183343,
+    "entities": 20729,
+    "mean": 0.1218,
+    "median": 0.0541,
+    "frac_below_0_5": 0.9482,
+    "frac_below_0_1": 0.6607
+   },
+   "paper": {
+    "query_slots": 183343,
+    "entities": 20729,
+    "mean": 0.1218,
+    "median": 0.0541,
+    "frac_below_0_5": 0.9482,
+    "frac_below_0_1": 0.6607
+   },
+   "core_three": {
+    "query_slots": 182793,
+    "entities": 20490,
+    "mean": 0.1208,
+    "median": 0.0538,
+    "frac_below_0_5": 0.9494,
+    "frac_below_0_1": 0.6621
+   },
+   "drop_Anatomy": {
+    "query_slots": 182793,
+    "entities": 20490,
+    "mean": 0.1208,
+    "median": 0.0538,
+    "frac_below_0_5": 0.9494,
+    "frac_below_0_1": 0.6621
+   },
+   "drop_Compound": {
+    "query_slots": 176077,
+    "entities": 19250,
+    "mean": 0.1184,
+    "median": 0.054,
+    "frac_below_0_5": 0.953,
+    "frac_below_0_1": 0.6635
+   },
+   "drop_Disease": {
+    "query_slots": 182512,
+    "entities": 20595,
+    "mean": 0.1216,
+    "median": 0.0539,
+    "frac_below_0_5": 0.9482,
+    "frac_below_0_1": 0.6614
+   },
+   "drop_Gene": {
+    "query_slots": 8647,
+    "entities": 1852,
+    "mean": 0.2157,
+    "median": 0.0678,
+    "frac_below_0_5": 0.8244,
+    "frac_below_0_1": 0.5586
+   }
+  },
+  "mean_range_across_definitions": [
+   0.1184,
+   0.2157
+  ],
+  "max_shift_from_paper_definition": 0.0939,
+  "frac_below_0_5_holds_above_half_everywhere": true
+ },
+ "primekg_stored": {
+  "types_present_in_ambiguous_slots": [
+   "anatomy",
+   "biological_process",
+   "cellular_component",
+   "disease",
+   "drug",
+   "effect/phenotype",
+   "exposure",
+   "gene/protein",
+   "molecular_function",
+   "pathway"
+  ],
+  "degree_identity": {
+   "ambiguous_entities": 64131,
+   "query_slots": 225058,
+   "mean_relation_degree_over_ambiguous": 3.5093,
+   "predicted_mean_precision": 0.285,
+   "measured_mean_precision": 0.285,
+   "entities_whose_slots_sum_to_one": 0.993,
+   "mean_slot_sum": 1.0002
+  },
+  "definitions": {
+   "all_types": {
+    "query_slots": 225058,
+    "entities": 64131,
+    "mean": 0.285,
+    "median": 0.1429,
+    "frac_below_0_5": 0.7133,
+    "frac_below_0_1": 0.4463
+   },
+   "paper": {
+    "query_slots": 163387,
+    "entities": 34391,
+    "mean": 0.2105,
+    "median": 0.0656,
+    "frac_below_0_5": 0.8187,
+    "frac_below_0_1": 0.5776
+   },
+   "core_three": {
+    "query_slots": 161759,
+    "entities": 33801,
+    "mean": 0.209,
+    "median": 0.0645,
+    "frac_below_0_5": 0.8202,
+    "frac_below_0_1": 0.5811
+   },
+   "drop_anatomy": {
+    "query_slots": 162998,
+    "entities": 34231,
+    "mean": 0.2101,
+    "median": 0.0656,
+    "frac_below_0_5": 0.8192,
+    "frac_below_0_1": 0.5777
+   },
+   "drop_disease": {
+    "query_slots": 137764,
+    "entities": 25323,
+    "mean": 0.1838,
+    "median": 0.0516,
+    "frac_below_0_5": 0.8491,
+    "frac_below_0_1": 0.626
+   },
+   "drop_drug": {
+    "query_slots": 152951,
+    "entities": 31242,
+    "mean": 0.2043,
+    "median": 0.067,
+    "frac_below_0_5": 0.8269,
+    "frac_below_0_1": 0.5742
+   },
+   "drop_exposure": {
+    "query_slots": 162148,
+    "entities": 33961,
+    "mean": 0.2095,
+    "median": 0.0645,
+    "frac_below_0_5": 0.8197,
+    "frac_below_0_1": 0.581
+   },
+   "drop_gene/protein": {
+    "query_slots": 37687,
+    "entities": 12807,
+    "mean": 0.34,
+    "median": 0.1667,
+    "frac_below_0_5": 0.6675,
+    "frac_below_0_1": 0.3993
+   }
+  },
+  "mean_range_across_definitions": [
+   0.1838,
+   0.34
+  ],
+  "max_shift_from_paper_definition": 0.1295,
+  "frac_below_0_5_holds_above_half_everywhere": true
+ },
+ "webqsp_question_distribution": {
+  "questions": 3145,
+  "asked_relation_mean": 0.0459,
+  "asked_relation_median": 0.0153,
+  "uniform_relation_mean": 0.0325,
+  "uniform_relation_median": 0.025,
+  "mean_ratio_asked_over_uniform": 1.412,
+  "median_ratio_asked_over_uniform": 0.612
+ }
+}

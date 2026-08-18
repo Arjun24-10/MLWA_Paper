@@ -1,0 +1,47 @@
+{
+ "folds": {
+  "direct": {
+   "n": 1624,
+   "accuracy": 0.7801,
+   "precision": 0.7848,
+   "naive_precision": 0.3158,
+   "empty_retrieval_rate": 0.1811
+  },
+  "formal": {
+   "n": 1624,
+   "accuracy": 0.8569,
+   "precision": 0.8637,
+   "naive_precision": 0.3158,
+   "empty_retrieval_rate": 0.1282
+  },
+  "casual": {
+   "n": 1624,
+   "accuracy": 0.6695,
+   "precision": 0.6742,
+   "naive_precision": 0.3158,
+   "empty_retrieval_rate": 0.2955
+  },
+  "imperative": {
+   "n": 1624,
+   "accuracy": 0.7506,
+   "precision": 0.7553,
+   "naive_precision": 0.3158,
+   "empty_retrieval_rate": 0.2143
+  },
+  "indirect": {
+   "n": 1624,
+   "accuracy": 0.5688,
+   "precision": 0.5731,
+   "naive_precision": 0.3158,
+   "empty_retrieval_rate": 0.4091
+  }
+ },
+ "accuracy_mean": 0.7252,
+ "accuracy_sd": 0.0986,
+ "accuracy_min": 0.5688,
+ "accuracy_max": 0.8569,
+ "precision_mean": 0.7302,
+ "precision_sd": 0.0992,
+ "naive_precision": 0.3158,
+ "note": "constrained arm only; every fold is unseen phrasing and unseen entity"
+}

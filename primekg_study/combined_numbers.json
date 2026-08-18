@@ -1,0 +1,267 @@
+{
+ "hetionet": {
+  "graph": "Hetionet v1.0",
+  "nodes": 47031,
+  "edges": 2250197,
+  "relation_types": 24,
+  "stores_both_directions": false,
+  "outgoing": {
+   "all_types": {
+    "entities": 20138,
+    "ambiguous": 17561,
+    "ambiguous_fraction": 0.872,
+    "delta_mean": 3.844,
+    "delta_max": 7,
+    "naive_precision": {
+     "query_slots": 74825,
+     "mean": 0.2349,
+     "ci95": [
+      0.2332,
+      0.2366
+     ],
+     "median": 0.1346,
+     "frac_below_0_5": 0.829,
+     "frac_below_0_1": 0.4167
+    }
+   },
+   "queryable_only": {
+    "entities": 20138,
+    "ambiguous": 17561,
+    "ambiguous_fraction": 0.872,
+    "naive_precision": {
+     "query_slots": 74825,
+     "mean": 0.2349,
+     "ci95": [
+      0.2332,
+      0.2366
+     ],
+     "median": 0.1346,
+     "frac_below_0_5": 0.829,
+     "frac_below_0_1": 0.4167
+    }
+   },
+   "confluent_fraction": 0.0337,
+   "confluent_entities": 592,
+   "by_entity_type": {
+    "Anatomy": {
+     "entities": 241,
+     "ambiguous_fraction": 0.1494,
+     "delta_mean": 1.299,
+     "delta_max": 3,
+     "naive_precision_mean": 0.4494,
+     "naive_precision_median": 0.3067
+    },
+    "Compound": {
+     "entities": 1529,
+     "ambiguous_fraction": 0.9091,
+     "delta_mean": 3.628,
+     "delta_max": 7,
+     "naive_precision_mean": 0.2571,
+     "naive_precision_median": 0.087
+    },
+    "Disease": {
+     "entities": 136,
+     "ambiguous_fraction": 0.9779,
+     "delta_mean": 4.412,
+     "delta_max": 6,
+     "naive_precision_mean": 0.2234,
+     "naive_precision_median": 0.1809
+    },
+    "Gene": {
+     "entities": 17887,
+     "ambiguous_fraction": 0.8946,
+     "delta_mean": 3.947,
+     "delta_max": 7,
+     "naive_precision_mean": 0.2329,
+     "naive_precision_median": 0.1372
+    },
+    "Pharmacologic Class": {
+     "entities": 345,
+     "ambiguous_fraction": 0.0,
+     "delta_mean": 1,
+     "delta_max": 1,
+     "naive_precision_mean": null,
+     "naive_precision_median": null
+    }
+   }
+  },
+  "incident": {
+   "all_types": {
+    "entities": 45158,
+    "ambiguous": 20729,
+    "ambiguous_fraction": 0.459,
+    "delta_mean": 4.601,
+    "delta_max": 19,
+    "naive_precision": {
+     "query_slots": 183343,
+     "mean": 0.1218,
+     "ci95": [
+      0.121,
+      0.1226
+     ],
+     "median": 0.0541,
+     "frac_below_0_5": 0.9482,
+     "frac_below_0_1": 0.6607
+    }
+   },
+   "queryable_only": {
+    "entities": 21564,
+    "ambiguous": 20729,
+    "ambiguous_fraction": 0.9613,
+    "naive_precision": {
+     "query_slots": 183343,
+     "mean": 0.1218,
+     "ci95": [
+      0.121,
+      0.1226
+     ],
+     "median": 0.0541,
+     "frac_below_0_5": 0.9482,
+     "frac_below_0_1": 0.6607
+    }
+   },
+   "confluent_fraction": 0.7745,
+   "confluent_entities": 16054,
+   "by_entity_type": {
+    "Anatomy": {
+     "entities": 400,
+     "ambiguous_fraction": 0.5975,
+     "delta_mean": 1.778,
+     "delta_max": 4,
+     "naive_precision_mean": 0.4573,
+     "naive_precision_median": 0.3919
+    },
+    "Compound": {
+     "entities": 1538,
+     "ambiguous_fraction": 0.9616,
+     "delta_mean": 4.763,
+     "delta_max": 9,
+     "naive_precision_mean": 0.2036,
+     "naive_precision_median": 0.0556
+    },
+    "Disease": {
+     "entities": 136,
+     "ambiguous_fraction": 0.9853,
+     "delta_mean": 6.125,
+     "delta_max": 9,
+     "naive_precision_mean": 0.1617,
+     "naive_precision_median": 0.0889
+    },
+    "Gene": {
+     "entities": 19145,
+     "ambiguous_fraction": 0.986,
+     "delta_mean": 9.139,
+     "delta_max": 19,
+     "naive_precision_mean": 0.1172,
+     "naive_precision_median": 0.0536
+    },
+    "Pharmacologic Class": {
+     "entities": 345,
+     "ambiguous_fraction": 0.0,
+     "delta_mean": 1,
+     "delta_max": 1,
+     "naive_precision_mean": null,
+     "naive_precision_median": null
+    }
+   }
+  }
+ },
+ "primekg": {
+  "graph": "PrimeKG",
+  "nodes": 129375,
+  "edge_rows": 8100498,
+  "edges_undirected": 4050064,
+  "relation_types": 30,
+  "stores_both_directions": true,
+  "reciprocation_rate": 1.0,
+  "outgoing": {
+   "all_types": {
+    "entities": 129375,
+    "ambiguous": 64131,
+    "ambiguous_fraction": 0.4957,
+    "delta_mean": 2.244,
+    "delta_max": 11,
+    "naive_precision": {
+     "query_slots": 225058,
+     "mean": 0.285,
+     "ci95": [
+      0.2838,
+      0.2863
+     ],
+     "median": 0.1429,
+     "frac_below_0_5": 0.7133,
+     "frac_below_0_1": 0.4463
+    }
+   },
+   "queryable_only": {
+    "entities": 67561,
+    "ambiguous": 34391,
+    "ambiguous_fraction": 0.509,
+    "naive_precision": {
+     "query_slots": 163387,
+     "mean": 0.2105,
+     "ci95": [
+      0.2092,
+      0.2119
+     ],
+     "median": 0.0656,
+     "frac_below_0_5": 0.8187,
+     "frac_below_0_1": 0.5776
+    }
+   },
+   "confluent_fraction": 0.007,
+   "confluent_entities": 449,
+   "by_entity_type": {
+    "anatomy": {
+     "entities": 14035,
+     "ambiguous_fraction": 0.0114,
+     "delta_mean": 1.016,
+     "delta_max": 3,
+     "naive_precision_mean": 0.4113,
+     "naive_precision_median": 0.0416
+    },
+    "disease": {
+     "entities": 17080,
+     "ambiguous_fraction": 0.5309,
+     "delta_mean": 1.969,
+     "delta_max": 8,
+     "naive_precision_mean": 0.3542,
+     "naive_precision_median": 0.2143
+    },
+    "drug": {
+     "entities": 7957,
+     "ambiguous_fraction": 0.3958,
+     "delta_mean": 1.916,
+     "delta_max": 6,
+     "naive_precision_mean": 0.3019,
+     "naive_precision_median": 0.0282
+    },
+    "exposure": {
+     "entities": 818,
+     "ambiguous_fraction": 0.5257,
+     "delta_mean": 1.989,
+     "delta_max": 6,
+     "naive_precision_mean": 0.3471,
+     "naive_precision_median": 0.3077
+    },
+    "gene/protein": {
+     "entities": 27671,
+     "ambiguous_fraction": 0.78,
+     "delta_mean": 4.763,
+     "delta_max": 11,
+     "naive_precision_mean": 0.1717,
+     "naive_precision_median": 0.0519
+    }
+   }
+  },
+  "incident": {
+   "degenerate": true,
+   "reason": "graph stores both directions of every edge, so the stored-direction model is already the incident model; adding inverse labels would force delta >= 2 everywhere"
+  }
+ },
+ "toy_graph_reference": {
+  "naive_precision": 0.35,
+  "edges": 11,
+  "queries": 16
+ }
+}
